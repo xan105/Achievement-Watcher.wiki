@@ -72,6 +72,8 @@ ws.onmessage = (evt) => { //Receive dummy response
 
 ### Problems you can expect to encounter
 
+- Some achievements may not have any description available
+
 - Sometimes you can receive more than one achievement in the same time or multiple in a very short time frame.
 
   Handle such case as you see fit :
@@ -79,6 +81,7 @@ ws.onmessage = (evt) => { //Receive dummy response
   + make a queue system
   + display them in cascade 
   + don't and override previous 🙃
+  + ...
 
 - Don't forget to handle error(s)
 
