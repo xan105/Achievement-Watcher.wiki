@@ -19,16 +19,20 @@ When this situation arises your best bet is to replace the current emulator by a
 The one commonly used in this case for games using the Steam SDK are :
 
 - [Goldberg Steam Emulator](https://gitlab.com/Mr_Goldberg/goldberg_emulator)
+
   Open source / Recent and up to date / cumbersome configuration
+
   Nowadays this is the one I'd recommend.
 
 - ALI213
-Scene emu / Versatile / Easiest to configure granted you know the Steam SDK version.
+
+  Scene emu / Versatile / Easiest to configure granted you know the Steam API/version number.
   
 - SmartSteamEmu
-A classic
-Unfortunately it hasn't been updated in years so it has its fair share of problems with newest games so because of that I wouldn't recommended it.
-Use it as a last chance kinda deal.
+
+  A classic
+
+  Unfortunately it hasn't been updated in years so it has its fair share of problems with newest games so because of that I wouldn't recommended it. Use it as a last chance kinda deal.
 
 Obviously this is not an exhaustive list and you can try your chance with the other supported emulators as well.
 
@@ -45,15 +49,15 @@ I will not explain to you how to use / configure them. I invite you to read thei
 - Use ['latest git version'](https://mr_goldberg.gitlab.io/goldberg_emulator/)
 - You have to '_feed_' this emulator with the achievements metadata (description, name, icons, etc)
 
-To help you in this task I've added a context menu entry : 
+  To help you in this task I've added a context menu entry : 
 
-![context_menu](https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/goldberg_context_menu.png)
+  ![context_menu](https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/goldberg_context_menu.png)
 
-Just right click on a game and select `Generate achievements.json for Goldberg Emu`. 
+  Just right click on a game and select `Generate achievements.json for Goldberg Emu`. 
 
-Place the generated files in the `steam_settings` folder which should be located next to the goldberg's _steam_api(64).dll_.
+  Place the generated files in the `steam_settings` folder which should be located next to the goldberg's _steam_api(64).dll_.
 
-If you don't see the game and thus don't have the context menu. Just create an empty dir in `%appdata%\Goldberg SteamEmu Saves` with the _appID_ of the game and it will appear in Achievement Watcher as a '0% game'.
+  If you don't see the game and thus don't have the context menu. Just create an empty dir in `%appdata%\Goldberg SteamEmu Saves` with the _appID_ of the game and it will appear in Achievement Watcher as a '0% game'.
 
 - Lastly the bare minimum configuration requires that you create a _steam_appid.txt_ in `steam_settings` with the game's _appID_ in it.
 
@@ -67,9 +71,9 @@ If you don't see the game and thus don't have the context menu. Just create an e
 API = 4.28.51.7
 ```
 
-Where do you find such a thing you might ask. 
+  Where do you find such a thing you might ask. 
 
-Right click on the original Steam dll of the game then go to `properties > details > file version`.
+  Right click on the original Steam dll of the game then go to `properties > details > file version`.
 
 - Change the `SaveType` to either `0` (game dir) or `1` ('My documents' folder)
 
