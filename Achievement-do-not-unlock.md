@@ -1,3 +1,5 @@
+## Achievement do not unlock / Achievement file is empty or doesn't exist
+
 Probably one of the most common issue you will encounter.
 
 ### The problem
