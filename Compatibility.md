@@ -9,9 +9,9 @@ Obviously they keep updating, changing, ... over time.<br/>
 |Emulator|Platform|Supported|Notification|
 |--------|--------|---------|------------|
 |Codex| Epic| ❌ | ❌ |
-|Nemirtingas| Epic | ❌ | ❌ |
-|Codex| Steam | ✔️ | ✔️ | |
-|Goldberg| Steam| ✔️ | ✔️ |
+|[Nemirtingas](https://gitlab.com/Nemirtingas/nemirtingas_epic_emu)| Epic | ❌ | ❌ |
+|Codex| Steam | ✔️ | ✔️ |
+|[Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator)| Steam |✔️ | ✔️ |
 |ALI213| Steam | ⚠️ | ✔️ |
 |DARKSiDERS / Hoodlum / Skidrow| Steam | ⚠️ | ✔️ |
 |SmartSteamEmu (Reborn)| Steam |✔️ | ✔️ |
@@ -32,6 +32,7 @@ Obviously they keep updating, changing, ... over time.<br/>
 |Epic| ❌ | ❌ |
 |Uplay|❌ | ❌ |
 |Gog Galaxy|❌ | ❌ |
+|Gog Games|⚠️ | ❌ |
 |Origin|❌ | ❌ |
 |Rockstar|❌ | ❌ |
 |Battle.net| ❌ | ❌ |
