@@ -12,8 +12,8 @@ Obviously they keep updating, changing, ... over time.<br/>
 |[Nemirtingas](https://gitlab.com/Nemirtingas/nemirtingas_epic_emu)| Epic | ❌ | ❌ |
 |Codex| Steam | ✔️ | ✔️ |
 |[Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator)| Steam |✔️ | ✔️ |
-|ALI213| Steam | ⚠️ | ✔️ |
-|DARKSiDERS / Hoodlum / Skidrow| Steam | ⚠️ | ✔️ |
+|ALI213| Steam | ⚙️ | ✔️ |
+|DARKSiDERS / Hoodlum / Skidrow| Steam | ⚙️ | ✔️ |
 |SmartSteamEmu (Reborn)| Steam |✔️ | ✔️ |
 |RLD! / 3DM | Steam | ✔️ | ⚠️ |
 |Skidrow| Steam | ✔️| ✔️ |
@@ -22,25 +22,25 @@ Obviously they keep updating, changing, ... over time.<br/>
 |3DM| Steam | ❌ | ❌ | 
 |GreenLuma Reborn and 2020| Steam |✔️ | ❌ |
 |CreamAPI| Steam |✔️ | ❌ |
-|RPCS3 (PS3) | Playstation | ⚠️ | ❌|
+|RPCS3 (PS3) | Playstation | ⚙️ | ❌|
 |Vita3k (PSP Vita) | Playstation | ❌ | ❌|    
 |LumaPlay | Uplay | ⚠️ | ❌ |
 
 |Official client|Supported|Notification|
 |--------|-----------|-----------------|
-|Steam|⚠️ | ❌ | 
-|Epic| ❌ | ❌ |
-|Uplay|❌ | ❌ |
+|Steam|⚙️ | ❌ | 
+|Epic| 🚫 | 🚫 |
+|Uplay|🚫 | 🚫 |
 |Gog Galaxy|❌ | ❌ |
-|Gog Games|⚠️ | ❌ |
+|Gog Games|⚙️⚠️ | ❌ |
 |Origin|❌ | ❌ |
-|Rockstar|❌ | ❌ |
 |Battle.net| ❌ | ❌ |
 |Xbox app| ❌ | ❌ |
 
-🚫: Not available (ex: emu doesn't have achievement support)<br/>
+🚫: Not available (ex: emu doesn't have achievement support or there is no public API that I know of)<br/>
 ✔️: Yes / out of the box<br/>
-⚠️: Some manual config and / or workaround needed<br/>
+⚙️: Some manual config and / or workaround needed<br/>
+⚠️: With some limitations<br/>
 ❌: Not (_yet?_) implemented<br/>
 
 <hr>
