@@ -14,13 +14,13 @@ Obviously they keep updating, changing, ... over time.<br/>
 |[Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator)| Steam |✔️ | ✔️ |
 |ALI213| Steam | ⚙️ | ✔️ |
 |DARKSiDERS / Hoodlum / Skidrow| Steam | ⚙️ | ✔️ |
-|SmartSteamEmu (Reborn)| Steam |✔️ | ✔️ |
+|SmartSteamEmu / SmartSteamEmu Reborn| Steam |✔️ | ✔️ |
 |RLD! / 3DM | Steam | ✔️ | ⚠️ |
 |Skidrow| Steam | ✔️| ✔️ |
 |Hoodlum| Steam | 🚫 | 🚫 |
 |CPY| Steam | 🚫 | 🚫 |
 |3DM| Steam | ❌ | ❌ | 
-|GreenLuma Reborn and 2020| Steam |✔️ | ❌ |
+|GreenLumaReborn / GreenLuma2020| Steam |✔️ | ❌ |
 |CreamAPI| Steam |✔️ | ❌ |
 |RPCS3 (PS3) | Playstation | ⚙️ | ❌|
 |Vita3k (PSP Vita) | Playstation | ❌ | ❌|    
