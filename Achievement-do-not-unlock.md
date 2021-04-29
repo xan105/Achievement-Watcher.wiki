@@ -4,18 +4,18 @@ Probably one of the most common issue you will encounter.
 
 ### The problem
 
-This application is not some sort of magical 'achievement enabler'. It **just reads** data **from files** in **your** system !
+This application is not some sort of magical 'achievement enabler'. It **just reads** data **from files** in **your** system !<br/>
+If there is **none** or it's **empty** even after unlocking an achievement then there isn't much AW can do about it ... <br/>
+So you should ask yourself "_why is it failing to dump achievement into a file_" and "_which emulator game _x_ is using_" instead of complaining that "game _x_ isn't working".
 
-If there is none or it's empty even after unlocking an achievement then there isn't much AW can do about it ... 
+💡 You will often have this issue (_empty file_) with the codex Steam emulator.
 
-Therefore you should ask yourself "which emulator game _x_ is using and why is it failing to dump achievement into a file" instead of complaining that "game _x_ isn't working".
-
-_You will often have this issue with for example the codex Steam emulator._
+⚠️ Note that some emu do not work out of the box by themselves : <br/>
+Goldberg Steam Emu and EMPRESS's Goldberg Steam Emu for example need to be _fed_ with the achievements metadata (description, name, icons, etc) in the `steam_settings` folder in order to work [more info](#goldberg-steam-emulator).
 
 ### Solution / Workaround
 
-When this situation arises your best bet is to replace the current emulator by another one.
-
+When this situation arises your best bet is to replace the current emulator by another one.<br/>
 The one commonly used in this case for games using the Steam SDK are :
 
 - [Goldberg Steam Emulator](https://gitlab.com/Mr_Goldberg/goldberg_emulator)
@@ -45,19 +45,20 @@ I will not explain to you how to use / configure them. I invite you to read thei
 
 ### Goldberg Steam Emulator
 
-
-- Use ['latest git version'](https://mr_goldberg.gitlab.io/goldberg_emulator/)
+- Use ['latest git version'](https://mr_goldberg.gitlab.io/goldberg_emulator/)<br/>
+  💡 If you want to use it with a CPY's denuvo release use the 'experimental' variant instead of the 'regular' and follow the instruction in the [readme](https://gitlab.com/Mr_Goldberg/goldberg_emulator/-/blob/master/Readme_experimental.txt)
 - You have to '_feed_' this emulator with the achievements metadata (description, name, icons, etc)
 
   To help you in this task I've added a context menu entry : 
 
   ![context_menu](https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/goldberg_context_menu.png)
 
-  Just right click on a game and select `Generate achievements.json for Goldberg Emu`. 
-
+  Just right click on a game and select `Generate achievements.json for Goldberg Emu`.<br/>
   Place the generated files in the `steam_settings` folder which should be located next to the goldberg's _steam_api(64).dll_.
 
-  If you don't see the game and thus don't have the context menu. Just create an empty dir in `%appdata%\Goldberg SteamEmu Saves` with the _appID_ of the game and it will appear in Achievement Watcher as a '0% game'.
+  💡 NB: EMPRESS's Goldberg emu this folder is located at `%AppData%\EMPRESS\[appID]\steam_settings`
+
+  If you don't see the game and thus don't have the context menu. Just create an empty dir in `%AppData%\Goldberg SteamEmu Saves` with the _appID_ of the game and it will appear in Achievement Watcher as a '0% game'.
 
 - Lastly the bare minimum configuration requires that you create a _steam_appid.txt_ in `steam_settings` with the game's _appID_ in it.
 
@@ -71,18 +72,13 @@ I will not explain to you how to use / configure them. I invite you to read thei
 API = 4.28.51.7
 ```
 
-  Where do you find such a thing you might ask. 
-
+  Where do you find such a thing you might ask.<br/>
   Right click on the original Steam dll of the game then go to `properties > details > file version`.
 
 - Change the `SaveType` to either `0` (game dir) or `1` ('My documents' folder)
 
-<hr>
-
-⚠️ Please note that when using the ALI213 emulator with AW you need to manually add it via `Settings > Folders`.
-
-You need to select the dir where the emu's configuration file is located (SteamConfig.ini, valve.ini, ali213.ini).
-
+⚠️ Please note that when using the ALI213 emulator with AW you need to manually add it via `Settings > Folders`.<br/>
+You need to select the dir where the emu's configuration file is located (SteamConfig.ini, valve.ini, ali213.ini).<br/>
 AW will find where your achievements are supposed to be located but with games using a complicated nested folders structure it might fail so I'd recommend using `SaveType = 1` to save you some trouble.
 
 
