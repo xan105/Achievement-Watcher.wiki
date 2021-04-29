@@ -16,7 +16,7 @@ Goldberg Steam Emu and EMPRESS's Goldberg Steam Emu for example need to be _fed_
 ### Solution / Workaround
 
 When this situation arises your best bet is to replace the current emulator by another one.<br/>
-The one commonly used in this case for games using the Steam SDK are :
+The ones commonly used in this case for games using the Steam SDK are :
 
 - [Goldberg Steam Emulator](https://gitlab.com/Mr_Goldberg/goldberg_emulator)
 
