@@ -39,8 +39,7 @@ Obviously this is not an exhaustive list and you can try your chance with the ot
 Don't ask me where to find these emulators :  
 ```Software provided here is purely for informational purposes and does not provide nor encourage illegal access to copyrighted material.```
 
-I will not explain to you how to use / configure them. I invite you to read their respective 'readme' and documentation.
-
+I will not explain to you how to use / configure them. I invite you to read their respective 'readme' and documentation.<br/>
 😇 That said here are the main things to do with some of them : 
 
 ### Goldberg Steam Emulator
