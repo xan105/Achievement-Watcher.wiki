@@ -1,6 +1,5 @@
 This is a work in progress ...
 
-+ [Home](https://github.com/xan105/Achievement-Watcher/wiki)
 + FAQ / Troubleshoot
   - [Achievement do not unlock](https://github.com/xan105/Achievement-Watcher/wiki/Achievement-do-not-unlock)
   - [Notification "Not Working"](https://github.com/xan105/Achievement-Watcher/wiki/Notification-%22Not-Working%22)
