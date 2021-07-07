@@ -19,3 +19,8 @@
    setting `checkIfProcessIsRunning` to `false` in `%AppData%\Achievement Watcher\cfg\options.ini` under `[notification_advanced]`.
 
 6. In doubt check the logs : `%AppData%\Achievement Watcher\logs\notification.log`.
+
+⚠️ NB:<br />
+ The notification "Now Playing" when you start a game is not an indication that achievement notification is enabled and that all is fine.<br />
+ It just notifies you that the playtime tracking has started.
+    
