@@ -136,12 +136,12 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
   
 - websocket<br />
   Broadcast achievement to all connected clients<br />
-  [More info](https://github.com/xan105/Achievement-Watcher#Websocket)
+  [More info](https://github.com/xan105/Achievement-Watcher/wiki/Websocket-Notification-'API')
   `default to true`
   
 - gntp <br />
   Send a 'Growl' notification to gntp@localhost:23053<br />
-  [More info](https://github.com/xan105/Achievement-Watcher#GNTP)
+  [More info](https://github.com/xan105/Achievement-Watcher/wiki/GNTP-(Growl-Notification-Transport-Protocol))
   `default to true`
   
 ### [notification_advanced]
