@@ -1,181 +1,171 @@
 Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but most of them are configurable via the GUI<br />
 
+1. - [achievement]
+2. - [achievement_source]
+3. - [notification]
+4. - [notification_toast]
+5. - [notification_transport]
+6. - [souvenir_screenshot]
+7. - [souvenir_video]
+
 ### [achievement]
 
 - lang<br />
-  default to user locale<br />
-  Both UI and data from Steam.<br />
+  The language to use for both the UI and data fetching (if available; otherwise fall back to English)<br />
+  `default to user locale`
   
 - showHidden<br />
-  default to false<br />
-  Wether or not show hidden achievements if any.<br />
+  Whether or not to show hidden achievements (if any)<br />
+  `default to false`
   
 - mergeDuplicate<br />
-  default to true<br />
-  Try to merge multiple achievement source for the same game.<br />
+  Try to merge multiple achievement source for the same game<br />
+  `default to true`
   
 - timeMergeRecentFirst<br/>
-  default to false<br />
-  When merging duplicates, show the most recent timestamp instead of the oldest.
+  When merging duplicates, show the most recent timestamp instead of the oldest<br/>
+  `default to false`
   
 - hideZero<br />
-  default to false<br />
-  Hide 0% Game.<br />
+  Hide '0% Game'<br />
+  `default to false`
   
 - thumbnailPortrait<br />
-  default to false<br />
-  Game thumbnail orientation: classic or portrait mode (Like the new Steam UI)
+  Game thumbnail orientation: classic or portrait mode (Like the new Steam UI)<br />
+  `default to false`
   
 ### [achievement_source]
 
 - legitSteam<br />
-  default to 0<br />
-  Steam games : (0) none / (1) installed / (2) owned.<br />
+  Steam games : (0) none / (1) installed / (2) owned<br />
+  `default to 0 (none)`
   
 - steamEmu<br />
-  default to true<br />
-  Import Steam Emu achievements
+  Import Steam Emu achievements<br />
+  `default to true`
   
 - greenLuma<br />
-  default to true<br />
-  Import GreenLuma achievements stored in the registry
+  Import GreenLuma achievements stored in the registry<br />
+  `default to true`
   
 - rpcs3<br />
-  default to true<br />
-  Import RPCS3 trophies
+  Import RPCS3 trophies<br />
+  `default to true`
   
 - lumaPlay<br />
-  default to false<br />
-  Import lumaPlay achievements
+  Import lumaPlay achievements<br />
+  `default to false`
  
 - importCache<br /> 
-  default to true<br />
   Import Watchdog's (Notification) cache as another source of achievement<br />
-  Use this(true) + mergeDuplicate(true) + timeMergeRecentFirst(false) to correct/fix most SteamEmu quirks 
+  _Use this(true) + mergeDuplicate(true) + timeMergeRecentFirst(false) to correct/fix most SteamEmu quirks_<br />
+  `default to true`
   
 ### [notification]
 
 - notify<br />
-  default to true<br />
-  Notify on achievement unlocking if possible. <br />
-  (`AchievementWatcher.exe` doesn't need to be running for this, but `watchdog.exe` does).<br />
-  
-- souvenir<br />
-  default to true<br />
-  Take a screenshot when you unlock an achievement in<br />
-  `"Pictures\[Game Name]\[Achievement Name].png"`<br />
- 
+  Notify on achievement unlocking (if possible)<br />
+  _(`AchievementWatcher.exe` doesn't need to be running for this, but the background process `node.exe watchdog` does)_<br />
+  `default to true`
+
 - showDesc<br />
-  default to false<br />
-  Show achievement description if any.<br />
+  Show achievement description (if any)<br />
+  `default to false`
   
 - rumble<br />
-  default to true<br />
-  Vibrates first xinput controller when unlocking an achievement.<br />
-  
+  Vibrate (force) first xinput controller when unlocking an achievement<br />
+  `default to true`
+
 - notifyOnProgress<br />
-  default to true<br />
-  Notify on achievement progress when possible.<br />
-  
+  Notify on achievement progress (if available)<br />
+  `default to true`
+
   <p align="center">
     <img src="https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/ach_progress.png" width="800px">
   </p>
-  
+
 - playtime<br />
-  default to true<br />
-  Notify on playtime tracking start/end.
+  Notify on playtime tracking start/end<br />
+  `default to true`
   
   <p align="center">
     <img src="https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/playtime_notification.png" width="720px">
   </p>
-
-- videoHighlight<br />
-  default to 0<br />
-  Record a short video when you unlock an achievement using the hardware encoder of your GPU (= low performance hit) in<br />
-  `"Videos\[Game Name]\[Achievement Name].mp4"`<br />
-  (0) disable / (1) NVIDIA (NVENC) / (2) AMD (AMF)<br />
-  
-  _This feature requires NVIDIA or AMD GPU with hardware-accelerated encoding capabilities._
   
 ### [notification_toast]
   
 - customToastAudio<br />
-  default to 1<br />
-  Specifies the sound to play when a toast notification is displayed.<br />
+  Specifies the sound to play when a **toast** notification is displayed<br />
   (0) disable-muted / (1) System default / (2) Custom sound specified by user<br />
+  `default to 1 (System default)`
   
 - toastSouvenir<br />
-  default to 0<br />
-  Display souvenir screenshot inside the toast (Win10 only).<br />
-  (0) disable / (1) header (image crop) / (2) footer (image resized to fit) <br />
-  <br />
-  Example:
-  
-  <table >
+  If you enabled the souvenir screenshot feature (see below)<br />
+  Display the souvenir screenshot inside the toast (Win10 only)<br />
+  (0) disable / (1) header (image crop) / (2) footer (image resized to fit)<br />
+  `default to 0 (disable)`
+
+  <table align="center">
   <tr>
-  <td align="center">header</td>
-  <td align="center">footer</td>
+    <td align="center">header (image crop)</td>
+    <td align="center">footer (image resized to fit)</td>
   </tr> 
   <tr>
-  <td align="left"><img src="https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/toastedSouvenir_header.gif" width="400px"></td>
-  <td align="left"><img src="https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/toastedSouvenir_footer.gif" width="400px"></td>
+    <td align="center"><img src="https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/toastedSouvenir_header.gif" width="400px"></td>
+    <td align="center"><img src="https://github.com/xan105/Achievement-Watcher/raw/master/screenshot/toastedSouvenir_footer.gif" width="400px"></td>
   </tr>
   </table>
   
-  Both will show the screenshot within their toast in the action center if there is enough space.<br />
-  Otherwise there will be an arrow to show/hide (collapse).<br />
-  
 - groupToast<br />
-  default to false<br />
-  Group toast by game within the Action Center
+  Group toast by game within the Action Center<br />
+  `default to false`
 
 ### [notification_transport]
   
 - toast <br />
-  default to true<br />
-  Use powershell to create a Windows 8-10 toast notification.<br />
+  Use PowerShell to create a Windows 8-10 toast notification<br />
+  `default to true`
   
 - winRT <br /> 
-  default to true<br />
-  Use Windows 10 WinRT API if available for faster toast instead of PowerShell.<br />
+  Use WinRT API (if available) for faster toast instead of PowerShell<br />
+  `default to true`
   
 - balloon <br /> 
-  default to true<br />
-  Fallback to balloon tooltip on toast notification failure.<br />
+  Fallback to balloon tooltip on toast notification failure<br />
+  `default to true`
   
 - websocket<br />
-  default to true<br />
   Broadcast achievement to all connected clients<br />
   [More info](https://github.com/xan105/Achievement-Watcher#Websocket)
+  `default to true`
   
 - gntp <br />
-  default to true<br />
-  Send a gntp@localhost:23053 if available.<br />
+  Send a 'Growl' notification to gntp@localhost:23053<br />
   [More info](https://github.com/xan105/Achievement-Watcher#GNTP)
+  `default to true`
   
 ### [notification_advanced]
 
-👮 Change these values only if you know what you are doing.<br />
+👮 Change these values only if you know what you are doing<br />
 
 - timeTreshold<br />
-  default to 10 (sec)<br />
-  Amount of sec an achievement is considered achieved from its timestamp value before being discarded.<br />
+  Amount of sec an achievement is considered achieved from its timestamp value before being discarded<br />
+  `default to 10 (sec)`
   
 - checkIfProcessIsRunning<br />
-  default to true<br />
-  When an achievement file is modified; Wether to check or not if the corresponding game is running and responding.<br />
-  <br />
-  Both options are mainly there to mitigate false positive.<br />
+  When an achievement file is modified; Whether to check or not if the corresponding game's binary is running and responding<br />
+  If the game's binary is unknown then this check will be skipped<br />
+  _This is mainly to mitigate false positive_<br />
+  `default to true`
   
 - tick<br />
-  default to 600 (ms)<br />
-  Ignore file modification within specified timeframe to prevent spam of notification when a game triggers multiple file write at the same time.<br />
-  Set it to 0 to disable this feature.<br />
+  Ignore file modification within the specified time frame to prevent spam of notification when a game triggers multiple file write at the same time<br />
+  Set it to 0 to disable this feature<br />
+  `default to 600 (ms)`
   
 - iconPrefetch<br />
-  default to true<br />
   If set to false notification icon is passed as an url.<br />
-  It is the underlying transport system responsability to handle the download / cache of said icon.<br />
+  It is the underlying transport system responsibility to handle the download / cache of said icon<br />
   _For example you can see information of notification assets cached by the Windows notification system in the registry under `HKCU\Software\Microsoft\Windows\CurrentVersion\PushNotifications\wpnidm`_
   
   In some rare cases it can fail, time out, etc... resulting in a notification without any icon.
@@ -190,10 +180,12 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
   
   When this option is set to true there will be an additional context menu 'Build icon notification cache' available in Achievement Watcher.
   Use this if you would like to download every game's icons beforehand.
+
+  `default to true`
   
 - appID<br />
   If not set, default to Xbox Game Bar if available otherwise to Xbox App<br />
-  Notification appID ([Application User Model ID](https://docs.microsoft.com/fr-fr/windows/desktop/shell/appids)).<br />
+  Notification appID ([Application User Model ID](https://docs.microsoft.com/fr-fr/windows/desktop/shell/appids))<br />
   Example: 
   
   |Name| AppID |
@@ -202,19 +194,67 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
   |Xbox App| Microsoft.XboxApp_8wekyb3d8bbwe!Microsoft.XboxApp |
   |Xbox App (Win 8)| microsoft.XboxLIVEGames_8wekyb3d8bbwe!Microsoft.XboxLIVEGames |
   
-  ⚠️ You need to use a UWP AppID otherwise you won't be able to remotely load ach. img.
+  ⚠️ You need to use a UWP AppID otherwise you won't be able to remotely load img (url); Unless you are using `iconPrefetch = true`
   
   Watchdog is by default using Xbox AppID(s) for three main reasons :
     + They are pre-shipped with Windows
     + They are pre-set to your focus assistant priority list
-    + They are UWP app so we are allowed to remotely load img.
+    + They are UWP app so we are allowed to remotely load img (url)
 
-### [souvenir_custom_dir]
+### [souvenir_screenshot]
 
 - screenshot<br />
-	If set, override default root folder (Pictures homefolder) where screenshot souvenirs are saved.<br />
-	eg: `D:\Pictures\Achievement Watcher`
-	
+  Take a screenshot when you unlock an achievement<br />
+  `default to true` 
+
+- custom_dir<br />
+  Save location.<br />
+  `default to ""` which equals to `"Pictures\[Game Name]\[Achievement Name].png"`
+
+- overwrite_image<br />
+  Overwrite existing file<br />
+  `default to false`
+
+### [souvenir_video]
+
 - video<br />
-	If set, override default root folder (Videos homefolder) where video souvenirs are saved.<br />
-	eg: `D:\Videos\Achievement Watcher`  
+  Record a short video when you unlock an achievement using the hardware encoder of your GPU (= low performance hit)<br />
+  _This feature requires NVIDIA or AMD GPU with hardware-accelerated encoding capabilities_<br />
+  (0) disable / (1) NVIDIA (NVENC) / (2) AMD (AMF)<br />
+  `default to 0 (disable)`
+
+- codec<br />
+  Video codec to use. (0) H.264/AVC / (1) H.265/HEVC<br />
+  _💡 Audio codec is AAC_
+  `default to 0 (H.264/AVC)`
+  
+- colorDepth10bits<br />
+  H.265/HEVC : use 8bits (false) or 10bits (true) color depth<br />
+  `default to false`
+
+- custom_dir<br />
+  Save location<br />
+   `default to ""` which equals to `"Videos\[Game Name]\[Achievement Name].mp4"`<br />
+
+- overwrite_video<br />
+  Overwrite existing file<br />
+  `default to false`
+
+- duration<br />
+
+  + 10 (sec)
+  + 15 (sec)
+  + 20 (sec)
+  + 30 (sec)
+  + 45 (sec)
+  
+  `default to 20`
+
+- framerate<br />
+  Frame per second (target input and target output)<br />
+  30 (fps) or 60 (fps)<br />
+  `default to 60`
+
+- cursor<br />
+  Capture mouse cursor or not<br />
+  `default to false`
