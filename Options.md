@@ -1,12 +1,12 @@
 Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but most of them are configurable via the GUI<br />
 
-1. - [achievement]
-2. - [achievement_source]
-3. - [notification]
-4. - [notification_toast]
-5. - [notification_transport]
-6. - [souvenir_screenshot]
-7. - [souvenir_video]
+1. - [achievement](#achievement)
+2. - [achievement_source](#achievement_source)
+3. - [notification](#notification)
+4. - [notification_toast](#notification_toast)
+5. - [notification_transport](#notification_transport)
+6. - [souvenir_screenshot](#souvenir_screenshot)
+7. - [souvenir_video](#souvenir_video)
 
 ### [achievement]
 
@@ -100,7 +100,7 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
   `default to 1 (System default)`
   
 - toastSouvenir<br />
-  If you enabled the souvenir screenshot feature (see below)<br />
+  If you enabled the souvenir screenshot feature ([see below](#souvenir_screenshot))<br />
   Display the souvenir screenshot inside the toast (Win10 only)<br />
   (0) disable / (1) header (image crop) / (2) footer (image resized to fit)<br />
   `default to 0 (disable)`
