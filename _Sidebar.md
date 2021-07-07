@@ -10,4 +10,4 @@
 + Configuration
   - [Options](https://github.com/xan105/Achievement-Watcher/wiki/Options)
   - [Steam Web API Key](https://github.com/xan105/Achievement-Watcher/wiki/Steam-Web-API-Key)
-  - [Command Line Args | URI Scheme](https://github.com/xan105/Achievement-Watcher/wiki/)
+  - [Command Line Args | URI Scheme](https://github.com/xan105/Achievement-Watcher/wiki/Command-Line-Args-%7C-URI-Scheme)
