@@ -2,8 +2,11 @@
 + FAQ / Troubleshoot
   - [Achievement do not unlock](https://github.com/xan105/Achievement-Watcher/wiki/Achievement-do-not-unlock)
 + Notification
+  - [Toast notification](https://github.com/xan105/Achievement-Watcher/wiki/Toast-notification)
   - [Websocket Notification 'API'](https://github.com/xan105/Achievement-Watcher/wiki/Websocket-Notification-'API')
   - [GNTP (Growl)](https://github.com/xan105/Achievement-Watcher/wiki/GNTP-(Growl-Notification-Transport-Protocol))
++ Compatibility
+  - [Overview](https://github.com/xan105/Achievement-Watcher/wiki/Compatibility)
 + Configuration
   - [Options](https://github.com/xan105/Achievement-Watcher/wiki/Options)
   - [Steam Web API Key](https://github.com/xan105/Achievement-Watcher/wiki/)
