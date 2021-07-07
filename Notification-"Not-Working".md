@@ -14,7 +14,7 @@
 
 5. By default Watchdog checks if the game's binary is running when an achievement is unlocked.<br />
    _If the binary info is missing then this check is skipped._<br />
-   The binary comes from an automatic generated list and can be wrong (you can report mismatch [here](https://github.com/xan105/Achievement-Watcher/discussions/145)).<br />
+   The binary comes from an automated generated list and can be wrong (you can report mismatch [here](https://github.com/xan105/Achievement-Watcher/discussions/145)).<br />
    If this check gives you trouble you can disable it by<br /> 
    setting `checkIfProcessIsRunning` to `false` in `%AppData%\Achievement Watcher\cfg\options.ini` under `[notification_advanced]`.
 
