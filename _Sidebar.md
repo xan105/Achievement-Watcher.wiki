@@ -4,3 +4,7 @@
 + Notification
   - [Websocket Notification 'API'](https://github.com/xan105/Achievement-Watcher/wiki/Websocket-Notification-'API')
   - [GNTP (Growl)](https://github.com/xan105/Achievement-Watcher/wiki/GNTP-(Growl-Notification-Transport-Protocol))
++ Configuration
+  - [Options](https://github.com/xan105/Achievement-Watcher/wiki/)
+  - [Steam Web API Key](https://github.com/xan105/Achievement-Watcher/wiki/)
+  - [Command Line Args | URI Scheme](https://github.com/xan105/Achievement-Watcher/wiki/)
