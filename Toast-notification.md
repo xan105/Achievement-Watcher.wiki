@@ -1,5 +1,7 @@
 Display a Windows toast notification when you unlock an achievement (_enabled by default_).<br />
 
+There might be a slight delay between the event and the display of the notification when running PowerShell and loading a remote image can take a few seconds in some cases.<br />
+
 Requirements
 -------------
 
@@ -40,7 +42,4 @@ Make sure notification and their features (banner, sound, etc) are enabled globa
 
 💡 Tip: To configure how long a notification is displayed use the setting `Show notification for ...` <br />
 By default this is set to 5sec but I recommend 7sec.
-
-
-//WIP
   
