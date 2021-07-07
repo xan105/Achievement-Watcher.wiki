@@ -209,7 +209,7 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 
 - custom_dir<br />
   Save location.<br />
-  `default to ""` which equals to `"Pictures\[Game Name]\[Achievement Name].png"`
+  `default to ""` which equals to home folder `"Pictures\[Game Name]\[Achievement Name].png"`
 
 - overwrite_image<br />
   Overwrite existing file<br />
@@ -234,7 +234,7 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 
 - custom_dir<br />
   Save location<br />
-   `default to ""` which equals to `"Videos\[Game Name]\[Achievement Name].mp4"`<br />
+   `default to ""` which equals to home folder `"Videos\[Game Name]\[Achievement Name].mp4"`<br />
 
 - overwrite_video<br />
   Overwrite existing file<br />
