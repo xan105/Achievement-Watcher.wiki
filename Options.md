@@ -225,7 +225,7 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 
 - codec<br />
   Video codec to use. (0) H.264/AVC / (1) H.265/HEVC<br />
-  _💡 Audio codec is AAC_
+  _💡 Audio codec is AAC_<br />
   `default to 0 (H.264/AVC)`
   
 - colorDepth10bits<br />
