@@ -55,7 +55,9 @@ I will not explain to you how to use / configure them. I invite you to read thei
   Just right click on a game and select `Generate achievements.json for Goldberg Emu`.
 
   Place the generated files in the `steam_settings` folder which should be located next to the goldberg's _steam_api(64).dll_.<br/>
-  💡 NB: EMPRESS's Goldberg emu this folder is located at `%AppData%\EMPRESS\[appID]\steam_settings`
+  💡 NB: EMPRESS's Goldberg emu this folder is located at: 
+     - `%AppData%\EMPRESS\[appID]\steam_settings` or
+     - `%Public%\EMPRESS\[appID]\steam_settings`
 
   If you don't see the game and thus don't have the context menu. Just create an empty dir in `%AppData%\Goldberg SteamEmu Saves` with the _appID_ of the game and it will appear in Achievement Watcher as a '0% game'.
 
