@@ -7,6 +7,7 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 5. - [notification_transport](#notification_transport)
 6. - [souvenir_screenshot](#souvenir_screenshot)
 7. - [souvenir_video](#souvenir_video)
+8. - [action](#action)
 
 ### [achievement]
 
@@ -258,3 +259,25 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 - cursor<br />
   Capture mouse cursor or not<br />
   `default to false`
+
+### [action]
+
+- target<br />
+  Process to spawn when you unlock an achievement. This can be a script (.bat, .cmd, .ps1, ...), a binary, whatever you want really.<br />
+  Achievement data will be exposed to the child process using env var as follow:
+
+```
+AW_APPID: unique game identifier
+AW_GAME: game name,
+AW_ACHIEVEMENT: achievement id (api name),
+AW_DISPLAYNAME: achievement title,
+AW_DESCRIPTION: achievement description (if any),
+AW_ICON: unlocked icon url,
+AW_TIME: unix timestamp
+```
+
+- cwd<br />
+Current working dir for the child process (default to the parent dir of the target path).
+
+- hide<br />
+Whether to spawn the child silently (no window) or not (default to true).
