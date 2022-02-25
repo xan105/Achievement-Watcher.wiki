@@ -263,7 +263,7 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 ### [action]
 
 - target<br />
-  Process to spawn (full path !) when you unlock an achievement. This can be a script (.bat, .cmd, .ps1, ...), a binary, whatever you want really.<br />
+  Process to spawn (full path !) when you unlock an achievement. This can be a script (.bat, .cmd, .ps1, ...), a binary, whatever you want really.
   Achievement data will be exposed to the child process using env var as follow:
 
 ```
