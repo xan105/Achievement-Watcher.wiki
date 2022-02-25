@@ -268,11 +268,11 @@ Options are stored in ```%AppData%\Achievement Watcher\cfg\options.ini``` but mo
 
 ```
 AW_APPID: unique game identifier
-AW_GAME: game name,
-AW_ACHIEVEMENT: achievement id (api name),
-AW_DISPLAYNAME: achievement title,
-AW_DESCRIPTION: achievement description (if any),
-AW_ICON: unlocked icon url,
+AW_GAME: game name
+AW_ACHIEVEMENT: achievement id (api name)
+AW_DISPLAYNAME: achievement title
+AW_DESCRIPTION: achievement description (if any)
+AW_ICON: unlocked icon url
 AW_TIME: unix timestamp
 ```
 
